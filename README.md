@@ -1,16 +1,40 @@
-## Hi there 👋
 
-<!--
-**mAn9o111cz/mAn9o111cz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Cynthia Zhou
 
-Here are some ideas to get you started:
+Computer Science @ University of Toronto · Class of 2030
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Exploring generalizable learning mechanisms across tasks, modalities, and environments.*
+
+[LinkedIn](https://www.linkedin.com/in/cynthia-zhou-339703434/) ·
+[Email](mailto:cynthiash.zhou@mail.utoronto.ca)
+
+## Research Interests
+
+- Representation Learning
+- Memory and Reasoning
+- Reinforcement Learning
+- Mathematical and Algorithmic Foundations of ML
+
+## Current Research
+
+Investigating memory mechanisms in streaming vision-language models,
+focusing on benchmark design, failure analysis, and information retention.
+
+## Technical Background
+
+**Programming:** Python, C++, Java
+
+**Frameworks & Libraries:** PyTorch, NumPy
+
+**Mathematics:** Linear Algebra, Mathematical Analysis,
+Graph Theory, Combinatorics, Algorithms
+
+**Other Tools:** LaTeX
+
+## Beyond Research
+
+Piano, music arrangement, snowboarding, and photography.
+
+---
+
+Also known as Mango.
