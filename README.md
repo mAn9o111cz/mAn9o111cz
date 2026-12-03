@@ -1,9 +1,9 @@
 
 # Cynthia Zhou
 
-Computer Science @ University of Toronto · Class of 2030
+Computer Science Specialist @ University of Toronto · Expected 2026-2029
 
-*Exploring generalizable learning mechanisms across tasks, modalities, and environments.*
+*Interested in the structure and generality of learning algorithms.*
 
 [LinkedIn](https://www.linkedin.com/in/cynthia-zhou-339703434/) ·
 [Email](mailto:cynthiash.zhou@mail.utoronto.ca)
@@ -12,13 +12,13 @@ Computer Science @ University of Toronto · Class of 2030
 
 - Representation Learning
 - Memory and Reasoning
+- Embodied AI
 - Reinforcement Learning
-- Mathematical and Algorithmic Foundations of ML
 
 ## Current Research
 
 Investigating memory mechanisms in streaming vision-language models,
-focusing on benchmark design, failure analysis, and information retention.
+focusing on benchmark design, failure analysis, method development and information retention.
 
 ## Technical Background
 
@@ -29,11 +29,11 @@ focusing on benchmark design, failure analysis, and information retention.
 **Mathematics:** Linear Algebra, Mathematical Analysis,
 Graph Theory, Combinatorics, Algorithms
 
-**Other Tools:** LaTeX
+**Tools:** LaTeX
 
 ## Beyond Research
 
-Piano, music arrangement, snowboarding, and photography.
+Piano, Music Arrangement, Rhythm Games, Snowboarding, Prose Writing and Photography.
 
 ---
 
