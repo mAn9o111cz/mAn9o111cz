@@ -7,6 +7,7 @@ Computer Science Specialist @ University of Toronto · Expected 2026-2029
 
 [LinkedIn](https://www.linkedin.com/in/cynthia-zhou-339703434/) ·
 [Email](mailto:cynthiash.zhou@mail.utoronto.ca)
+[https://man9o111cz.github.io/]{https://man9o111cz.github.io/}
 
 ## Research Interests
 
